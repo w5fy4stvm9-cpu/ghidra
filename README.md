@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [NationalSecurityAgency](https://github.com/NationalSecurityAgency) project's [ghidra](https://github.com/NationalSecurityAgency/ghidra). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original Apache-2.0 license is kept unchanged.
+
 <img src="Ghidra/Features/Base/src/main/resources/images/GHIDRA_3.png" width="400">
 
 # Ghidra Software Reverse Engineering Framework
